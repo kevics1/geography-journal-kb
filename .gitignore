@@ -1,0 +1,21 @@
+# Dependencies
+05-数据文件/scripts/node_modules/
+
+# Temp files
+*.log
+*.json.bak
+.download_progress/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+
+# AI / Tool internal
+.workbuddy/
+.obsidian/
+.playwright-cli/
+05-数据文件/raw/pdfs/

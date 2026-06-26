@@ -1,0 +1,8879 @@
+[
+  {
+    "title": "理解地理耦合实现地理集成",
+    "authors": "宋长青, 程昌秀, 杨晓帆, 叶思菁, 高培超",
+    "doi": "10.11821/dlxb202001001",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球变化下作物物候研究进展",
+    "authors": "刘玉洁, 葛全胜, 戴君虎",
+    "doi": "10.11821/dlxb202001002",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "巴黎协定排放情景下中亚地区降水变化响应",
+    "authors": "王芳, 张晋韬",
+    "doi": "10.11821/dlxb202001003",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "海河流域夏季降水关键区季内演变及其环流配置的定量化分析",
+    "authors": "何丽烨, 程善俊, 马宁, 郭军",
+    "doi": "10.11821/dlxb202001004",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "华北地区"
+    ]
+  },
+  {
+    "title": "中国东北地区植被生产力控制因素分析",
+    "authors": "周玉科",
+    "doi": "10.11821/dlxb202001005",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "东北地区"
+    ]
+  },
+  {
+    "title": "1899—2011年青藏高原南部枪勇错沉积物磁性矿物的环境意义",
+    "authors": "高星, 康世昌, 刘青松, 陈鹏飞, 段宗奇",
+    "doi": "10.11821/dlxb202001006",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "生态环境"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "青藏高原土壤水分变化对近地面气温的影响",
+    "authors": "范科科, 张强, 孙鹏, 宋长青, 余慧倩, 朱秀迪, 申泽西",
+    "doi": "10.11821/dlxb202001007",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "气候与全球变化"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "基于多源遥感数据的玛纳斯河流域冰川物质平衡变化",
+    "authors": "赵贵宁, 张正勇, 刘琳, 徐丽萍, 王璞玉, 李丽, 宁珊",
+    "doi": "10.11821/dlxb202001008",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "地理信息科学"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "北京地区景观城市化进程对暴雨过程的影响",
+    "authors": "张杰, 史培军, 杨静, 龚道溢",
+    "doi": "10.11821/dlxb202001009",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "气候与全球变化"
+    ],
+    "regions": [
+      "华北地区"
+    ]
+  },
+  {
+    "title": "围填海影响下东海区主要海湾形态时空演变",
+    "authors": "李加林, 王丽佳",
+    "doi": "10.11821/dlxb202001010",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "中国土地利用空间格局刻画方法研究",
+    "authors": "鞠洪润, 左丽君, 张增祥, 赵晓丽, 汪潇, 温庆可, 刘芳, 徐进勇, 刘斌, 易玲, 胡顺光, 孙菲菲, 汤占中",
+    "doi": "10.11821/dlxb202001011",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "基于土地利用格局重建的区域生境质量时空变化分析",
+    "authors": "张学儒, 周杰, 李梦梅",
+    "doi": "10.11821/dlxb202001012",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市土地城镇化多层级影响因素分析",
+    "authors": "张凯煌, 千庆兰, 杨青生",
+    "doi": "10.11821/dlxb202001013",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市规划建设用地标准及气候和地形地貌修订",
+    "authors": "徐勇, 赵燊, 樊杰",
+    "doi": "10.11821/dlxb202001014",
+    "year": 2020,
+    "volume": 75,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "气候与全球变化",
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "博台线—中国区域发展均衡线的重要功能与建设构想",
+    "authors": "方创琳",
+    "doi": "10.11821/dlxb202002001",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "发展地理学研究进展与展望",
+    "authors": "邓祥征, 金贵, 何书金, 王成新, 李兆华, 王占岐, 宋马林, 杨庆媛, 张安录, 陈建成",
+    "doi": "10.11821/dlxb202002002",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市流动人口居留意愿影响因素的空间分异特征",
+    "authors": "古恒宇, 孟鑫, 沈体雁, 崔娜娜",
+    "doi": "10.11821/dlxb202002003",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理",
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "青藏高原人口地域分异规律及胡焕庸线思想应用",
+    "authors": "戚伟, 刘盛和, 周亮",
+    "doi": "10.11821/dlxb202002004",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "基于个体移动轨迹的多中心城市引力模型验证",
+    "authors": "丁亮, 钮心毅, 宋小冬",
+    "doi": "10.11821/dlxb202002005",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "交通与基础设施"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "省直管县改革背景下地级市空间溢出效应对县域产业结构的影响",
+    "authors": "赵建吉, 王艳华, 王珏, 苗长虹",
+    "doi": "10.11821/dlxb202002006",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国高校地理研究发展与态势",
+    "authors": "武亚群, 李双双, 延军平, 汪成博",
+    "doi": "10.11821/dlxb202002007",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国优质基础教育资源空间格局形成机制及综合效应",
+    "authors": "袁振杰, 郭隽万果, 杨韵莹, 朱竑",
+    "doi": "10.11821/dlxb202002008",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "2000—2014年全球粮食安全格局的时空演化及影响因素",
+    "authors": "马恩朴, 蔡建明, 林静, 郭华, 韩燕, 廖柳文",
+    "doi": "10.11821/dlxb202002009",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "黄土高原乡村体制转换与转型发展",
+    "authors": "鲁大铭, 杨新军, 石育中, 王子侨",
+    "doi": "10.11821/dlxb202002010",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "青藏高原",
+      "西北干旱区"
+    ]
+  },
+  {
+    "title": "乡村发展与重构格局特征及振兴路径——以广西为例",
+    "authors": "屠爽爽, 郑瑜晗, 龙花楼, 万诗梦, 梁小丽, 王炜",
+    "doi": "10.11821/dlxb202002011",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "传统村落文化景观保护性补偿模型及湘西实证",
+    "authors": "刘春腊, 徐美, 刘沛林, 曾凡超",
+    "doi": "10.11821/dlxb202002012",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "乡村概念再认知",
+    "authors": "胡晓亮, 李红波, 张小林, 袁源",
+    "doi": "10.11821/dlxb202002013",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球地方化视角下旅游地尺度重组——以浙江乌镇为例",
+    "authors": "陆林, 张清源, 许艳, 黄剑锋, 徐雨晨",
+    "doi": "10.11821/dlxb202002014",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理"
+    ],
+    "regions": [
+      "华东地区",
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "南京内城商业绅士化发育特征研究",
+    "authors": "宋伟轩, 孙洁, 陈艳如, 尹上岗, 陈培阳",
+    "doi": "10.11821/dlxb202002015",
+    "year": 2020,
+    "volume": 75,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人文地理学"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "中国生态水文学发展趋势与重点方向",
+    "authors": "夏军, 张永勇, 穆兴民, 左其亭, 周宇建, 赵广举",
+    "doi": "10.11821/dlxb202003001",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "基于格点数据的1961—2016年中国气候季节时空变化",
+    "authors": "马彬, 张勃",
+    "doi": "10.11821/dlxb202003002",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "基于MODIS积雪产品的高亚洲融雪末期雪线高度遥感监测",
+    "authors": "王晓茹, 唐志光, 王建, 王欣, 魏俊锋",
+    "doi": "10.11821/dlxb202003003",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "京津冀冬季冷空气过程的低频特征及西伯利亚高压低频变化的影响",
+    "authors": "马宁, 何丽烨, 梁苏洁, 郭军",
+    "doi": "10.11821/dlxb202003004",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华北地区",
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "基于大数据的极端暴雨事件下城市道路交通及人群活动时空响应",
+    "authors": "易嘉伟, 王楠, 千家乐, 马廷, 杜云艳, 裴韬, 周成虎, 涂文娜, 刘张, 王会蒙",
+    "doi": "10.11821/dlxb202003005",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "城市与区域发展",
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "70年来中国风沙地貌学的发展",
+    "authors": "董治宝, 吕萍",
+    "doi": "10.11821/dlxb202003006",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "长江中游江汉—洞庭盆地全新世以来水文环境演变与人类活动",
+    "authors": "赵成双苹, 莫多闻",
+    "doi": "10.11821/dlxb202003007",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "气候与全球变化",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "鄱阳湖水文特征动态变化遥感监测",
+    "authors": "孙芳蒂, 马荣华",
+    "doi": "10.11821/dlxb202003008",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄河泥沙冲沉积区土壤有机碳不同组分空间特征及变异机制",
+    "authors": "张俊华, 李国栋, 王岩松, 朱连奇, 赵文亮, 丁亚鹏",
+    "doi": "10.11821/dlxb202003009",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市群城市用地扩张时空动态特征",
+    "authors": "欧阳晓, 朱翔",
+    "doi": "10.11821/dlxb202003010",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城镇化与生态环境近远程耦合关系研究进展",
+    "authors": "任宇飞, 方创琳, 李广东, 孙思奥, 鲍超, 刘若文",
+    "doi": "10.11821/dlxb202003011",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "城市与区域发展"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "横断山区产水服务空间异质性及归因分析",
+    "authors": "戴尔阜, 王亚慧",
+    "doi": "10.11821/dlxb202003012",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "地理信息科学"
+    ],
+    "regions": [
+      "西南地区"
+    ]
+  },
+  {
+    "title": "南北过渡带植被类型图遥感制图案例研究",
+    "authors": "姚永慧, 张俊瑶, 索南东主",
+    "doi": "10.11821/dlxb202003013",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "冰冻圈服务综合区划理论与方法",
+    "authors": "林浩曦, 黄金川, 效存德, 漆潇潇, 陈云谦",
+    "doi": "10.11821/dlxb202003014",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球气候变化下南海诸岛保护优先区识别分析",
+    "authors": "左秀玲, 苏奋振, 张宇, 吴文周, 吴迪",
+    "doi": "10.11821/dlxb202003015",
+    "year": 2020,
+    "volume": 75,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "政治与地缘"
+    ],
+    "regions": [
+      "海洋与海岸带",
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "空间恢复力理论支持下的人地系统动态研究进展",
+    "authors": "刘焱序, 傅伯杰, 王帅, 赵文武, 李琰",
+    "doi": "10.11821/dlxb202004001",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地理时空三向聚类分析方法的构建与实践",
+    "authors": "程昌秀, 宋长青, 吴晓静, 沈石, 高培超, 叶思菁",
+    "doi": "10.11821/dlxb202004002",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城镇化区域无人机低空航路网迭代构建的理论体系与技术路径",
+    "authors": "徐晨晨, 叶虎平, 岳焕印, 谭翔, 廖小罕",
+    "doi": "10.11821/dlxb202004003",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "喜马拉雅山脉中段土地覆被的垂直分异特征",
+    "authors": "张镱锂, 吴雪, 郑度",
+    "doi": "10.11821/dlxb202004004",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "黄土高原植被覆盖变化对生态系统服务影响及其阈值",
+    "authors": "张琨, 吕一河, 傅伯杰, 尹礼唱, 于丹丹",
+    "doi": "10.11821/dlxb202004005",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "自然地理学"
+    ],
+    "regions": [
+      "青藏高原",
+      "西北干旱区"
+    ]
+  },
+  {
+    "title": "1982—2015年中国气候变化和人类活动对植被NDVI变化的影响",
+    "authors": "金凯, 王飞, 韩剑桥, 史尚渝, 丁文斌",
+    "doi": "10.11821/dlxb202004006",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "自然地理学",
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "伏牛山地区森林生态系统服务权衡协同效应多尺度分析",
+    "authors": "张静静, 朱文博, 朱连奇, 李艳红",
+    "doi": "10.11821/dlxb202004007",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "面向事件过程的秦岭南北极端降水时空变化特征",
+    "authors": "李双双, 汪成博, 延军平, 刘宪锋",
+    "doi": "10.11821/dlxb202004008",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "政治与地缘"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "喀斯特关键带水土气CO2分压垂直转化特征及影响因素",
+    "authors": "汪炎林, 周忠发, 薛冰清, 李坡, 田衷珲, 张结, 汤云涛",
+    "doi": "10.11821/dlxb202004009",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "西南地区"
+    ]
+  },
+  {
+    "title": "基于GWR模型的中国水资源绿色效率驱动机理",
+    "authors": "孙才志, 马奇飞, 赵良仕",
+    "doi": "10.11821/dlxb202004010",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "基于水能源食物生态纽带因果关系和贝叶斯网络的锡尔河流域用水分析",
+    "authors": "施海洋, 罗格平, 郑宏伟, 陈春波, 白洁, 刘铁",
+    "doi": "10.11821/dlxb202004011",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "南海珊瑚礁人工岛淡水透镜体形成过程及影响因素",
+    "authors": "韩冬梅, 曹国亮, 宋献方",
+    "doi": "10.11821/dlxb202004012",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "基于SWAT模型的森林分布不连续流域水源涵养量多时间尺度分析",
+    "authors": "林峰, 陈兴伟, 姚文艺, 方艺辉, 邓海军, 吴杰峰, 林炳青",
+    "doi": "10.11821/dlxb202004013",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "河流过程的累积现象和随机模型",
+    "authors": "景唤, 钟德钰, 张红武, 石旭芳, 王彦君",
+    "doi": "10.11821/dlxb202004014",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "金沙江巧家—蒙姑段的阶地发育与河谷地貌演化",
+    "authors": "刘芬良, 高红山, 李宗盟, 潘保田, 苏怀",
+    "doi": "10.11821/dlxb202004015",
+    "year": 2020,
+    "volume": 75,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "美丽中国建设的地理学使命与人地系统耦合路径",
+    "authors": "葛全胜, 方创琳, 江东",
+    "doi": "10.11821/dlxb202005001",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国乡村振兴规划的基础理论与方法论",
+    "authors": "刘彦随",
+    "doi": "10.11821/dlxb202005002",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "一带一路建设模式研究——基于制度与文化视角",
+    "authors": "刘卫东, 姚秋蕙",
+    "doi": "10.11821/dlxb202005003",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "制度与文化对嵌入式技术海外转移的影响——以蒙内铁路为例",
+    "authors": "王姣娥, 杜方叶, 刘卫东",
+    "doi": "10.11821/dlxb202005004",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中欧班列对企业生产组织方式的影响——以TCL波兰工厂为例",
+    "authors": "刘慧, 顾伟男, 刘卫东, 王姣娥",
+    "doi": "10.11821/dlxb202005005",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "铁路技术跨越式转移的制度经济文化适应性——基于亚吉铁路的实证分析",
+    "authors": "王成金, 谢永顺, 陈沛然, 李绪茂",
+    "doi": "10.11821/dlxb202005006",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国境外政府间合作园区多尺度耦合建设机制——以中白工业园为例",
+    "authors": "刘志高, 王涛",
+    "doi": "10.11821/dlxb202005007",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "合作伙伴关系视角下的海外园区政策移动性研究——以泰中罗勇工业园为例",
+    "authors": "宋涛, 刘卫东, 高菠阳, 刘志高, 郑智",
+    "doi": "10.11821/dlxb202005008",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "论海外园区在中国企业对外投资中的作用——以柬埔寨西哈努克港经济特区为例",
+    "authors": "陈伟, 叶尔肯·吾扎提, 熊韦, 计启迪",
+    "doi": "10.11821/dlxb202005009",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "基于地理学视角的国际空间规划嬗变与启示",
+    "authors": "杨庆媛, 罗奎, 劳昕",
+    "doi": "10.11821/dlxb202005010",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "基于居住环境的常州城市居民生活质量空间结构",
+    "authors": "冯健, 钟奕纯",
+    "doi": "10.11821/dlxb202005011",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市轨道交通和建成环境对居民步行行为的影响",
+    "authors": "黄晓燕, 曹小曙, 殷江滨, 马瑞光",
+    "doi": "10.11821/dlxb202005012",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "交通与基础设施",
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "论乡村空间治理与城乡融合发展",
+    "authors": "戈大专, 龙花楼",
+    "doi": "10.11821/dlxb202005013",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国农业竞争力时空格局演化及其影响因素",
+    "authors": "魏素豪, 李晶, 李泽怡, 宗刚",
+    "doi": "10.11821/dlxb202005014",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "长三角地区城市化空间关联特征及内在机制",
+    "authors": "崔耀平, 刘玄, 李东阳, 邓晴心, 徐佳宁, 石欣瑜, 秦耀辰",
+    "doi": "10.11821/dlxb202005015",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "基于超效率SBM模型的中国城市碳排放绩效时空演变格局及预测",
+    "authors": "王少剑, 高爽, 黄永源, 史晨怡",
+    "doi": "10.11821/dlxb202005016",
+    "year": 2020,
+    "volume": 75,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球城市人居环境韧性的时空分异与影响机制",
+    "authors": "方创琳, 王振波, 刘海猛",
+    "doi": "10.11821/dlxb202006001",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "中国农业农村发展研究回顾与展望",
+    "authors": "龙花楼, 张英男, 屠爽爽",
+    "doi": "10.11821/dlxb202006002",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国乡村地域系统与乡村振兴战略",
+    "authors": "刘彦随, 周扬, 李玉恒",
+    "doi": "10.11821/dlxb202006003",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国农业生产空间识别与优化",
+    "authors": "王亚飞, 郭锐, 樊杰",
+    "doi": "10.11821/dlxb202006004",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国典型山区农业水土资源匹配格局",
+    "authors": "章光新, 邓伟, 何岩, 张丰松, 李琳, 张依然",
+    "doi": "10.11821/dlxb202006005",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国县域数字乡村发展空间分异",
+    "authors": "牛力曲, 刘彦随",
+    "doi": "10.11821/dlxb202006006",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "江苏省乡村聚落空间格局演变",
+    "authors": "李小建, 杨慧敏, 刘晨光",
+    "doi": "10.11821/dlxb202006007",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "中国北方农牧交错带生态安全格局",
+    "authors": "谢高地, 曹淑艳, 鲁春霞, 肖玉, 张昌顺",
+    "doi": "10.11821/dlxb202006008",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "基于生态网络的黄土丘陵沟壑区生态安全格局",
+    "authors": "彭建, 赵会娟, 刘焱序, 吴健生",
+    "doi": "10.11821/dlxb202006009",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "秦岭生态系统服务权衡与协同",
+    "authors": "刘宪锋, 潘耀忠, 朱秀芳, 李双双",
+    "doi": "10.11821/dlxb202006010",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国陆地生态系统碳汇时空格局",
+    "authors": "朴世龙, 何悦, 方精云",
+    "doi": "10.11821/dlxb202006011",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国东部森林土壤有机碳储量",
+    "authors": "王绍强, 周成虎, 刘纪远, 李克让, 杨晓梅",
+    "doi": "10.11821/dlxb202006012",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球城市网络联系强度",
+    "authors": "李恩康, 陆玉麒, 陈娱",
+    "doi": "10.11821/dlxb202006013",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "中国城市群空间结构特征",
+    "authors": "方创琳, 毛其智, 倪鹏飞",
+    "doi": "10.11821/dlxb202006014",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市韧性的综合测度",
+    "authors": "修春亮, 魏冶, 王绮",
+    "doi": "10.11821/dlxb202006015",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "首都都市圈空间结构演化",
+    "authors": "黄金川, 林浩曦, 漆潇潇",
+    "doi": "10.11821/dlxb202006016",
+    "year": 2020,
+    "volume": 75,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "气候变化和人类活动对中国植被固碳的贡献",
+    "authors": "陈斌, 李海萍, 朴世龙",
+    "doi": "10.11821/dlxb202007001",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "1985—2015年中国县域城镇化格局",
+    "authors": "刘彦随, 杨忍, 林元城",
+    "doi": "10.11821/dlxb202007002",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国人口流动网络格局",
+    "authors": "戚伟, 赵美风, 刘盛和",
+    "doi": "10.11821/dlxb202007003",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国环境污染的时空转移",
+    "authors": "沈镭, 钟帅, 胡纾寒",
+    "doi": "10.11821/dlxb202007004",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "粤港澳大湾区生态系统服务",
+    "authors": "吴健生, 王仰麟, 张小飞, 彭建, 刘焱序",
+    "doi": "10.11821/dlxb202007005",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "一带一路沿线国家城镇化格局",
+    "authors": "董锁成, 杨洋, 李富佳, 程昊, 李静, 李宇",
+    "doi": "10.11821/dlxb202007006",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "政治与地缘"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "中国工业用地效率",
+    "authors": "黄大全, 洪丽璇, 梁进社",
+    "doi": "10.11821/dlxb202007007",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "长三角城市群碳排放",
+    "authors": "陈明星, 叶超, 陆大道, 隋昱文, 郭莎莎",
+    "doi": "10.11821/dlxb202007008",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "气候与全球变化"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "丝绸之路经济带核心区城镇化",
+    "authors": "方创琳, 高倩, 张小雷, 程卫国",
+    "doi": "10.11821/dlxb202007009",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "哈尼梯田遗产区乡村聚落",
+    "authors": "角媛梅, 张丹丹, 刘志林, 刘澄静",
+    "doi": "10.11821/dlxb202007010",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "江苏省乡村多功能演化",
+    "authors": "乔伟峰, 戈大专, 高金龙, 卢诚, 黄璐莹",
+    "doi": "10.11821/dlxb202007011",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "中国农地流转",
+    "authors": "王亚辉, 李秀彬, 辛良杰, 谈明洪, 蒋敏",
+    "doi": "10.11821/dlxb202007012",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国农村多维贫困",
+    "authors": "刘艳华, 徐勇",
+    "doi": "10.11821/dlxb202007013",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "京津冀城市群生态用地",
+    "authors": "李广东, 方创琳",
+    "doi": "10.11821/dlxb202007014",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "华北地区",
+      "华南地区"
+    ]
+  },
+  {
+    "title": "珠江三角洲城市群生态安全",
+    "authors": "李杨帆, 林静玉, 孙翔",
+    "doi": "10.11821/dlxb202007015",
+    "year": 2020,
+    "volume": 75,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "北京城市老年贫困人口识别与空间分布",
+    "authors": "高晓路, 吴丹贤, 颜秉秋",
+    "doi": "10.11821/dlxb202008001",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "人口与健康地理"
+    ],
+    "regions": [
+      "华北地区"
+    ]
+  },
+  {
+    "title": "中国县域人口老龄化影响机制",
+    "authors": "敖荣军, 常亮",
+    "doi": "10.11821/dlxb202008002",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "上海市不同住宅区居民就业空间研究",
+    "authors": "王德, 李丹, 傅英姿",
+    "doi": "10.11821/dlxb202008003",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "中国边境地区的城镇化格局及其驱动力",
+    "authors": "宋周莺, 祝巧玲",
+    "doi": "10.11821/dlxb202008004",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "政治与地缘"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "行政区划调整对政区位势的影响与定量化测度",
+    "authors": "王开泳, 冯润东",
+    "doi": "10.11821/dlxb202008005",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国多维贫困测度及时空交互特征",
+    "authors": "金贵, 邓祥征, 董寅, 吴锋",
+    "doi": "10.11821/dlxb202008006",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国专业村镇空间格局及其影响因素",
+    "authors": "曹智, 刘彦随, 李裕瑞, 王永生",
+    "doi": "10.11821/dlxb202008007",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "新安江流域生态补偿政府主体博弈",
+    "authors": "任以胜, 陆林, 虞虎, 朱道才",
+    "doi": "10.11821/dlxb202008008",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "重庆市乡村生产空间系统脆弱性",
+    "authors": "王成, 何焱洲",
+    "doi": "10.11821/dlxb202008009",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "西南地区"
+    ]
+  },
+  {
+    "title": "1950—2015年中国棉花生产时空动态变化",
+    "authors": "马春玥, 买买提·沙吾提, 姚杰, 古丽努尔·依沙克",
+    "doi": "10.11821/dlxb202008010",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市旅游增长极限分析框架",
+    "authors": "梁增贤, 保继刚",
+    "doi": "10.11821/dlxb202008011",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "亚欧大陆铁路地缘系统格局及形成机理",
+    "authors": "王成金, 李绪茂, 陈沛然, 谢永顺, 刘卫东",
+    "doi": "10.11821/dlxb202008012",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "旅游背景下传统仪式空间生产的三元互动实践",
+    "authors": "孙九霞, 许泳霞, 王学基",
+    "doi": "10.11821/dlxb202008013",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人文地理学",
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "长江经济带旅游效率与规模的时空演化",
+    "authors": "方世敏, 黄琰",
+    "doi": "10.11821/dlxb202008014",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "西安曲江新区移民群体的地方意义建构",
+    "authors": "胡宪洋, 白凯, 花菲菲, 王利尖",
+    "doi": "10.11821/dlxb202008015",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "融合式研究趋势下的地理信息教学体系探索",
+    "authors": "乐阳, 李清泉, 郭仁忠",
+    "doi": "10.11821/dlxb202008016",
+    "year": 2020,
+    "volume": 75,
+    "issue": 8,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "创新地理学研究进展与展望",
+    "authors": "杜德斌, 段德忠, 夏启繁",
+    "doi": "10.11821/dlxb202009001",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人文地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "论区域发展平衡与协调",
+    "authors": "孙久文, 张翱",
+    "doi": "10.11821/dlxb202009002",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "基于夜间灯光数据的中国县域多维贫困",
+    "authors": "潘竟虎, 胡艳兴",
+    "doi": "10.11821/dlxb202009003",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国农业干旱脆弱性",
+    "authors": "王志强, 刘宪锋, 马海云",
+    "doi": "10.11821/dlxb202009004",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市绿地降温效应",
+    "authors": "孔繁花, 尹海伟, 刘金勇, 闫伟姣, 孙常峰",
+    "doi": "10.11821/dlxb202009005",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "乡村振兴背景下农村居民点重构",
+    "authors": "李裕瑞, 刘彦随, 龙花楼",
+    "doi": "10.11821/dlxb202009006",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国交通运输碳排放",
+    "authors": "王成金, 郑海霞",
+    "doi": "10.11821/dlxb202009007",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "交通与基础设施"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "基于复杂网络的全球集装箱港口",
+    "authors": "王列辉, 洪彦",
+    "doi": "10.11821/dlxb202009008",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "交通与基础设施"
+    ],
+    "regions": [
+      "海洋与海岸带",
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "中国生态补偿研究进展",
+    "authors": "刘春腊, 刘卫东, 徐美",
+    "doi": "10.11821/dlxb202009009",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地理学视角下的人居环境",
+    "authors": "张文忠, 余建辉, 李广东, 谌丽",
+    "doi": "10.11821/dlxb202009010",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "中国人地关系研究进展",
+    "authors": "李小云, 杨宇, 刘毅",
+    "doi": "10.11821/dlxb202009011",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市群资源环境承载力",
+    "authors": "封志明, 杨艳昭, 游珍, 施慧",
+    "doi": "10.11821/dlxb202009012",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄河流域生态保护与高质量发展",
+    "authors": "刘昌明, 刘小莽, 汤秋鸿, 田富强, 杨大文",
+    "doi": "10.11821/dlxb202009013",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国碳达峰碳中和目标下碳排放空间",
+    "authors": "王少剑, 高爽, 黄永源, 刘合林",
+    "doi": "10.11821/dlxb202009014",
+    "year": 2020,
+    "volume": 75,
+    "issue": 9,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "美丽中国建设的理论认识",
+    "authors": "葛全胜, 杨林生, 方创琳, 刘彦随",
+    "doi": "10.11821/dlxb202011001",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国国土空间优化配置",
+    "authors": "樊杰, 周侃, 陈东",
+    "doi": "10.11821/dlxb202011002",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "国土空间规划的双评价",
+    "authors": "方创琳, 王振波, 刘海猛",
+    "doi": "10.11821/dlxb202011003",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国农村贫困化地域分异",
+    "authors": "刘彦随, 李进涛",
+    "doi": "10.11821/dlxb202011004",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "一带一路背景下中欧班列",
+    "authors": "王姣娥, 焦敬娟, 景悦, 马丽",
+    "doi": "10.11821/dlxb202011005",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "信息技术对中国城市网络结构的影响",
+    "authors": "甄峰, 王波, 陈映雪",
+    "doi": "10.11821/dlxb202011006",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市群一体化水平",
+    "authors": "方创琳, 宋吉涛, 张蔷, 李铭",
+    "doi": "10.11821/dlxb202011007",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国沿海地区海洋经济效率",
+    "authors": "李博, 张志强, 苏飞",
+    "doi": "10.11821/dlxb202011008",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "中国城市碳排放绩效",
+    "authors": "孙久文, 姚鹏",
+    "doi": "10.11821/dlxb202011009",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "干旱区水资源适应性管理",
+    "authors": "邓铭江",
+    "doi": "10.11821/dlxb202011010",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "西北干旱区"
+    ]
+  },
+  {
+    "title": "黄河流域水—能源—粮食纽带",
+    "authors": "郝帅, 李发东",
+    "doi": "10.11821/dlxb202011011",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市韧性时空演变",
+    "authors": "李广东, 方创琳",
+    "doi": "10.11821/dlxb202011012",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "长江经济带城市土地利用效率",
+    "authors": "金贵, 邓祥征, 陈冬冬, 王佩",
+    "doi": "10.11821/dlxb202011013",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国自然保护地体系建设",
+    "authors": "高吉喜, 徐梦佳, 邹长新",
+    "doi": "10.11821/dlxb202011014",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国自然地理区划研究进展",
+    "authors": "吴绍洪, 赵东升, 尹云鹤, 杨勤业, 张雪芹",
+    "doi": "10.11821/dlxb202011015",
+    "year": 2020,
+    "volume": 75,
+    "issue": 11,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地理科学与资源研究所80年回顾及展望",
+    "authors": "葛全胜, 廖小罕, 高星, 封志明, 刘卫东, 廖晓勇, 诸云强",
+    "doi": "10.11821/dlxb202012001",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "自然地理学创新发展与展望",
+    "authors": "刘昌明, 郑度, 崔鹏, 葛全胜, 刘纪远, 吴绍洪, 汤秋鸿, 宋献方, 杨林生",
+    "doi": "10.11821/dlxb202012002",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "人文与经济地理学的发展和展望",
+    "authors": "陆大道, 刘彦随, 方创琳, 陈明星, 王姣娥, 席建超",
+    "doi": "10.11821/dlxb202012003",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人文地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地理信息科学发展与技术应用",
+    "authors": "周成虎, 孙九林, 苏奋振, 杨晓梅, 裴韬, 葛咏, 杨雅萍, 张岸, 廖小罕, 陆锋, 高星, 付东杰",
+    "doi": "10.11821/dlxb202012004",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "自然资源综合考察与资源科学综合研究",
+    "authors": "孙鸿烈, 石玉林, 李文华, 封志明, 江东",
+    "doi": "10.11821/dlxb202012005",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "生态系统科学研究与生态系统管理",
+    "authors": "于贵瑞, 李文华, 邵明安, 张扬建, 王绍强, 牛书丽, 何洪林, 戴尔阜, 李发东, 马泽清",
+    "doi": "10.11821/dlxb202012006",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "面向国民经济主战场的区域农业研究",
+    "authors": "欧阳竹, 邓祥征, 孙志刚, 龙花楼, 张林秀, 李发东, 金贵",
+    "doi": "10.11821/dlxb202012007",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地理科学与资源科学的国家智库建设",
+    "authors": "葛全胜, 刘卫东, 孙鸿烈, 郑度, 孙九林, 陆大道, 方创琳, 杨林生",
+    "doi": "10.11821/dlxb202012008",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "野外科学观测研究台站和科学数据中心建设发展",
+    "authors": "廖小罕, 封志明, 高星, 孙鸿烈, 孙九林, 于贵瑞, 戴尔阜, 占车生, 马泽清, 于秀波, 何洪林, 杨雅萍, 刘荣高, 戴君虎, 刘闯, 王卷乐",
+    "doi": "10.11821/dlxb202012009",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国产业发展与布局的关联法则",
+    "authors": "贺灿飞, 朱晟君",
+    "doi": "10.11821/dlxb202012010",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "适应人口发展的现代化综合交通运输体系研究",
+    "authors": "赵鹏军, 吕迪, 胡昊宇, 曹毓书, 谢金芯, 庞亮, 曾良恩, 张听雨, 袁丹丹",
+    "doi": "10.11821/dlxb202012011",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "交通与基础设施",
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "邻近性对人口再流动目的地选择的影响",
+    "authors": "刘涛, 卓云霞, 王洁晶",
+    "doi": "10.11821/dlxb202012012",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国大城市蔓延指数的开发",
+    "authors": "岳文泽, 吴桐, 刘学, 张琳琳, 吴次芳, 叶艳妹, 郑国轴",
+    "doi": "10.11821/dlxb202012013",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市标度律及标度因子时空特征",
+    "authors": "焦利民, 雷玮倩, 许刚, 徐智邦, 周正梓",
+    "doi": "10.11821/dlxb202012014",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球高科技产品贸易结构演化及影响因素",
+    "authors": "段德忠, 杜德斌",
+    "doi": "10.11821/dlxb202012015",
+    "year": 2020,
+    "volume": 75,
+    "issue": 12,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "中国自然地理学的研究进展与展望",
+    "authors": "傅伯杰, 吕一河, 高光耀",
+    "doi": "10.11821/dlxb202101001",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "基于社会生态系统视角的乡村韧性",
+    "authors": "李玉恒, 阎佳玉, 武文豪, 刘彦随",
+    "doi": "10.11821/dlxb202101002",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国县域城镇化格局",
+    "authors": "刘彦随, 杨忍, 林元城",
+    "doi": "10.11821/dlxb202101003",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "行政区划研究的理论框架",
+    "authors": "王开泳, 陈田",
+    "doi": "10.11821/dlxb202101004",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市群高质量发展",
+    "authors": "方创琳, 王振波, 刘海猛",
+    "doi": "10.11821/dlxb202101005",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球气候变化对水文循环的影响",
+    "authors": "陈发虎, 董广辉, 陈建徽, 安成邦",
+    "doi": "10.11821/dlxb202101006",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "基于大数据的人口流动",
+    "authors": "刘瑜, 康朝贵, 王法辉",
+    "doi": "10.11821/dlxb202101007",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理",
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国土地利用转型",
+    "authors": "龙花楼, 陈坤秋",
+    "doi": "10.11821/dlxb202101008",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "国土空间规划中的生态修复",
+    "authors": "彭建, 吕丹娜, 董建权, 刘焱序",
+    "doi": "10.11821/dlxb202101009",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "京津冀城市群城镇化与生态环境",
+    "authors": "方创琳, 杨晓梅, 王振波",
+    "doi": "10.11821/dlxb202101010",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "华北地区"
+    ]
+  },
+  {
+    "title": "经济地理学视角下的创新",
+    "authors": "贺灿飞, 郭琪, 马妍, 范帅邦, 赵瑜嘉",
+    "doi": "10.11821/dlxb202101011",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人文地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "复杂网络视角下的全球贸易",
+    "authors": "杜德斌, 段德忠, 刘承良, 马亚华",
+    "doi": "10.11821/dlxb202101012",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "中国城乡发展转型",
+    "authors": "刘彦随, 龙花楼, 李裕瑞",
+    "doi": "10.11821/dlxb202101013",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国农业生产空间优化",
+    "authors": "刘彦随, 张紫雯, 王介勇",
+    "doi": "10.11821/dlxb202101014",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市群碳达峰碳中和",
+    "authors": "王少剑, 高爽, 刘合林",
+    "doi": "10.11821/dlxb202101015",
+    "year": 2021,
+    "volume": 76,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国自然地理区划新方案",
+    "authors": "郑度, 吴绍洪, 尹云鹤, 杨勤业, 赵东升, 张雪芹",
+    "doi": "10.11821/dlxb202102001",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "行政地域单元与自然地域单元的关系",
+    "authors": "高江波, 侯文娟, 赵东升, 吴绍洪",
+    "doi": "10.11821/dlxb202102002",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地理大数据支持下的社会感知",
+    "authors": "刘瑜, 姚欣, 龚俐, 康朝贵, 施迅, 王法辉, 王姣娥, 张毅, 赵鹏飞, 朱递, 朱欣焰",
+    "doi": "10.11821/dlxb202102003",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "多中心空间结构与区域协调发展",
+    "authors": "孙斌栋, 丁嵩, 魏旭红",
+    "doi": "10.11821/dlxb202102004",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市网络的空间组织",
+    "authors": "王姣娥, 杜德林, 金凤君",
+    "doi": "10.11821/dlxb202102005",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国县域农村贫困化",
+    "authors": "刘彦随, 周扬, 刘继来",
+    "doi": "10.11821/dlxb202102006",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球化与地方化相互作用",
+    "authors": "刘卫东, Michael Dunford, 高菠阳",
+    "doi": "10.11821/dlxb202102007",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "生态系统服务与人类福祉",
+    "authors": "傅伯杰, 张立伟",
+    "doi": "10.11821/dlxb202102008",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国碳排放时空格局",
+    "authors": "王少剑, 谢紫寒, 林靖",
+    "doi": "10.11821/dlxb202102009",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "数字经济发展与区域创新",
+    "authors": "汪明峰, 郝厚雪",
+    "doi": "10.11821/dlxb202102010",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国收缩城市",
+    "authors": "吴康, 龙瀛, 杨宇",
+    "doi": "10.11821/dlxb202102011",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "乡村重构与乡村振兴",
+    "authors": "龙花楼, 屠爽爽",
+    "doi": "10.11821/dlxb202102012",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "旅游地社会生态系统",
+    "authors": "陆林, 任以胜, 徐雨晨",
+    "doi": "10.11821/dlxb202102013",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "国土空间治理",
+    "authors": "陈明星, 隋昱文, 郭莎莎",
+    "doi": "10.11821/dlxb202102014",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄河流域人水关系",
+    "authors": "刘昌明, 田富强, 刘小莽",
+    "doi": "10.11821/dlxb202102015",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市轨道交通与城市空间",
+    "authors": "黄洁, 王姣娥, 金凤君",
+    "doi": "10.11821/dlxb202102016",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "交通与基础设施",
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "基于手机数据的城市活力",
+    "authors": "秦萧, 甄峰, 熊丽芳, 朱寿佳",
+    "doi": "10.11821/dlxb202102017",
+    "year": 2021,
+    "volume": 76,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "河湖水系连通的关键科学问题与研究方向",
+    "authors": "刘昌明, 李宗礼, 王中根, 郝秀平, 赵长森",
+    "doi": "10.11821/dlxb202103001",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "河湖水系连通理论基础与优先领域",
+    "authors": "李宗礼, 刘昌明, 郝秀平, 邱冰, 王中根",
+    "doi": "10.11821/dlxb202103002",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国农业干旱预测研究",
+    "authors": "吴海江, 粟晓玲, 张更喜",
+    "doi": "10.11821/dlxb202103003",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄土高原东亚夏季风变化的环境磁学记录",
+    "authors": "梁潇, 杨萍果, 姚娇, 张鹏, 张建辉, 孙鹏飞, 敖红",
+    "doi": "10.11821/dlxb202103004",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "气候与全球变化",
+      "生态环境"
+    ],
+    "regions": [
+      "青藏高原",
+      "西北干旱区"
+    ]
+  },
+  {
+    "title": "亚洲夏季风降水的强迫特征",
+    "authors": "王志远, 王江林, 贾佳, 刘健",
+    "doi": "10.11821/dlxb202103005",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城镇发展与地表温度的空间关系",
+    "authors": "沈中健, 曾坚",
+    "doi": "10.11821/dlxb202103006",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "植被变化对全球陆面蒸散发的影响",
+    "authors": "张永强, 孔冬冬, 张选泽, 田静, 李聪聪",
+    "doi": "10.11821/dlxb202103007",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "气候与全球变化"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "面向地貌学本源的数字地形分析",
+    "authors": "熊礼阳, 汤国安, 杨昕, 李发源",
+    "doi": "10.11821/dlxb202103008",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "若尔盖盆地河流古洪水沉积及其对黄河水系演变的启示",
+    "authors": "黄春长",
+    "doi": "10.11821/dlxb202103009",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "中国生态过渡带分布的空间识别",
+    "authors": "范泽孟",
+    "doi": "10.11821/dlxb202103010",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "西藏资源环境承载力综合评价",
+    "authors": "封志明, 游珍, 杨艳昭, 施慧",
+    "doi": "10.11821/dlxb202103011",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "区域环境功能管控区划方法及应用",
+    "authors": "陈妤凡, 徐勇",
+    "doi": "10.11821/dlxb202103012",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国自然保护区缓解人类活动压力评估",
+    "authors": "张涵, 黎夏, 石洪, 刘晓娟",
+    "doi": "10.11821/dlxb202103013",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "广州市主城区风道特征与通风效能评估",
+    "authors": "陈翔, 孙武, 沈子桐, 朱琳琳, 张佳滨, 许伟",
+    "doi": "10.11821/dlxb202103014",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "烟台海岸带土壤重金属定量源解析",
+    "authors": "吕建树",
+    "doi": "10.11821/dlxb202103015",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "黄河流域生态经济走廊绿色发展",
+    "authors": "郭付友, 佟连军, 仇方道, 李一鸣",
+    "doi": "10.11821/dlxb202103016",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城乡PM2.5中多环芳烃特征与健康风险",
+    "authors": "蔡瑞婷, 肖舜, 董治宝, 曹军骥, 张宁宁, 刘随心, 沈振兴, 徐红梅, 陶燕, 李星敏, 王鑫, 王雨萌",
+    "doi": "10.11821/dlxb202103017",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国耕地规模化流转租金",
+    "authors": "徐羽, 李秀彬, 辛良杰",
+    "doi": "10.11821/dlxb202103018",
+    "year": 2021,
+    "volume": 76,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "贸易保护出口溢出效应与中国出口市场拓展",
+    "authors": "贺灿飞, 余昌达, 金璐璐",
+    "doi": "10.11821/dlxb202104001",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球留学生留学网络时空演化",
+    "authors": "侯纯光, 杜德斌, 刘承良, 桂钦昌, 刘树峰, 覃雄合",
+    "doi": "10.11821/dlxb202104002",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "城市空间增长与人口密度变化",
+    "authors": "赵睿, 焦利民, 许刚, 徐智邦, 董婷",
+    "doi": "10.11821/dlxb202104003",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "知识流动空间的城市关系建构",
+    "authors": "马海涛",
+    "doi": "10.11821/dlxb202104004",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地理距离对互联网信息传播的影响",
+    "authors": "黄鑫楠, 孙斌栋, 张婷麟",
+    "doi": "10.11821/dlxb202104005",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "乡村可持续性与乡村可持续性科学",
+    "authors": "贺艳华, 邬建国, 周国华, 周兵兵",
+    "doi": "10.11821/dlxb202104006",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "区域多维贫困测量的理论与方法",
+    "authors": "李寻欢, 周扬, 陈玉福",
+    "doi": "10.11821/dlxb202104007",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国农村深度贫困的空间扫描",
+    "authors": "潘竟虎, 冯娅娅",
+    "doi": "10.11821/dlxb202104008",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "传统聚落文化景观基因的符号机制",
+    "authors": "胡最, 邓运员, 刘沛林, 彭惠军",
+    "doi": "10.11821/dlxb202104009",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "亚欧大陆海陆交通可达性空间格局演化",
+    "authors": "李鲁奇, 吴启焰, 刘可文, 梁双波, 钱超峰",
+    "doi": "10.11821/dlxb202104010",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "交通与基础设施"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城际专线物流网络空间格局",
+    "authors": "任梦瑶, 肖作鹏, 王缉宪",
+    "doi": "10.11821/dlxb202104011",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "交通与基础设施"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "居民工作日与节假日的城际出行网络",
+    "authors": "李涛, 王姣娥, 高兴川",
+    "doi": "10.11821/dlxb202104012",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "上海郊区社区居民活动空间隔离",
+    "authors": "塔娜, 申悦",
+    "doi": "10.11821/dlxb202104013",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "距离欲对旅游者目的地选择的影响",
+    "authors": "曹晶晶, 章锦河, 王昶, 孙晋坤, 陈敏",
+    "doi": "10.11821/dlxb202104014",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "山西省A级旅游景区空间分布",
+    "authors": "刘敏, 郝炜",
+    "doi": "10.11821/dlxb202104015",
+    "year": 2021,
+    "volume": 76,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理"
+    ],
+    "regions": [
+      "华北地区"
+    ]
+  },
+  {
+    "title": "中国综合自然区划",
+    "authors": "郑景云, 尹云鹤, 李炳元",
+    "doi": "10.11821/dlxb202105001",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地理协同论",
+    "authors": "史培军, 宋长青, 程昌秀",
+    "doi": "10.11821/dlxb202105002",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地理分析中的空间效应",
+    "authors": "王劲峰, 徐成东",
+    "doi": "10.11821/dlxb202105003",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "人地系统耦合模型",
+    "authors": "高江波, 焦珂伟, 吴绍洪",
+    "doi": "10.11821/dlxb202105004",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "长江经济带生态保护",
+    "authors": "杨桂山, 徐昔保, 李平星",
+    "doi": "10.11821/dlxb202105005",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄河源区水源涵养",
+    "authors": "卢宏玮, 史斌, 王伟, 赵勇, 于福亮",
+    "doi": "10.11821/dlxb202105006",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "青藏高原冰湖变化",
+    "authors": "姚檀栋, 邬光剑, 徐柏青, 王伟财, 高晶, 安宝晟",
+    "doi": "10.11821/dlxb202105007",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "中国人口迁移流动",
+    "authors": "朱宇, 林李月, 柯文前",
+    "doi": "10.11821/dlxb202105008",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "服务业地理学",
+    "authors": "方远平, 毕斗斗, 陈再齐, 谢蔓",
+    "doi": "10.11821/dlxb202105009",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "一带一路的贸易效应",
+    "authors": "刘慧, 刘卫东",
+    "doi": "10.11821/dlxb202105010",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "土地利用变化模型",
+    "authors": "黎夏, 刘小平, 李少英, 陈逸敏, 许晓聪, 李丹, 吴志峰",
+    "doi": "10.11821/dlxb202105011",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市热岛效应",
+    "authors": "宫鹏, 陈斌, 李雪草, 姚尧, 余柏蒗, 黄舟, 刘瑜, 张浩然, 赵旭, 王杰, 林欣, 汤俊卿, 胡元超, 高凯",
+    "doi": "10.11821/dlxb202105012",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "耕地细碎化",
+    "authors": "吕晓, 肖宝玉",
+    "doi": "10.11821/dlxb202105013",
+    "year": 2021,
+    "volume": 76,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "京津冀城市群土地利用变化",
+    "authors": "匡文慧, 迟文峰, 史文娇",
+    "doi": "10.11821/dlxb202106001",
+    "year": 2021,
+    "volume": 76,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "华北地区"
+    ]
+  },
+  {
+    "title": "长三角城市群空间结构",
+    "authors": "陈雯, 王珏, 孙伟",
+    "doi": "10.11821/dlxb202106002",
+    "year": 2021,
+    "volume": 76,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "粤港澳大湾区协同发展",
+    "authors": "叶玉瑶, 王长建, 吴康敏, 张虹鸥, 李升发, 黄耿志",
+    "doi": "10.11821/dlxb202106003",
+    "year": 2021,
+    "volume": 76,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "成渝城市群发展",
+    "authors": "方一平, 杨德伟, 于慧",
+    "doi": "10.11821/dlxb202106004",
+    "year": 2021,
+    "volume": 76,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "西南地区"
+    ]
+  },
+  {
+    "title": "长江中游城市群",
+    "authors": "王磊, 周国华, 唐承丽",
+    "doi": "10.11821/dlxb202106005",
+    "year": 2021,
+    "volume": 76,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄河流域城市群",
+    "authors": "苗长虹, 艾少伟, 赵建吉",
+    "doi": "10.11821/dlxb202106006",
+    "year": 2021,
+    "volume": 76,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市规划",
+    "authors": "顾朝林, 甄峰, 张京祥",
+    "doi": "10.11821/dlxb202106007",
+    "year": 2021,
+    "volume": 76,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "东北振兴",
+    "authors": "金凤君, 王成金, 王姣娥, 马丽, 杨宇",
+    "doi": "10.11821/dlxb202106008",
+    "year": 2021,
+    "volume": 76,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "东北地区"
+    ]
+  },
+  {
+    "title": "一带一路设施联通",
+    "authors": "刘卫东, 宋周莺, 刘志高, 叶尔肯·吾扎提, 宋涛, 牛方曲",
+    "doi": "10.11821/dlxb202106009",
+    "year": 2021,
+    "volume": 76,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "中国滑雪旅游",
+    "authors": "保继刚, 张朝枝, 徐红罡",
+    "doi": "10.11821/dlxb202106010",
+    "year": 2021,
+    "volume": 76,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市韧性",
+    "authors": "李郇, 徐现祥, 罗小龙",
+    "doi": "10.11821/dlxb202106011",
+    "year": 2021,
+    "volume": 76,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "生态资产核算",
+    "authors": "高吉喜, 范小杉, 李慧颖, 田美荣",
+    "doi": "10.11821/dlxb202106012",
+    "year": 2021,
+    "volume": 76,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "空间玻尔兹曼熵的研究进展与应用",
+    "authors": "高培超, 程昌秀, 叶思菁, 沈石, 张红",
+    "doi": "10.11821/dlxb202107001",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "水—粮食—能源纽带关系研究进展",
+    "authors": "林志慧, 刘宪锋, 陈瑛, 傅伯杰",
+    "doi": "10.11821/dlxb202107002",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国北方干湿过渡区生态系统生产力气候变化风险评估",
+    "authors": "尹云鹤, 马丹阳, 邓浩宇, 吴绍洪",
+    "doi": "10.11821/dlxb202107003",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "西辽河流域中晚全新世气候环境演变",
+    "authors": "何瑾, 刘演, 田彦国, 王泽, 肖鑫, 姜锋, 刘韬, 孙千里, 陈静, 李茂田, 陈中原",
+    "doi": "10.11821/dlxb202107004",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "气候与全球变化",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "东西伯利亚苔原—泰加林过渡带植被遥感物候",
+    "authors": "李程, 庄大方, 何剑锋, 文可戈",
+    "doi": "10.11821/dlxb202107005",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "气候与全球变化",
+      "地理信息科学"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "艾比湖流域典型荒漠植被水分利用来源",
+    "authors": "郝帅, 李发东",
+    "doi": "10.11821/dlxb202107006",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "西北干旱区"
+    ]
+  },
+  {
+    "title": "北京城市空间形态对热岛分布影响",
+    "authors": "刘勇洪, 徐永明, 张方敏, 舒文军",
+    "doi": "10.11821/dlxb202107007",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "华北地区"
+    ]
+  },
+  {
+    "title": "盐城滨海湿地植被分类",
+    "authors": "刘瑞清, 李加林, 孙超, 孙伟伟, 曹罗丹, 田鹏",
+    "doi": "10.11821/dlxb202107008",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "中国湖泊浮游植物生物量时空动态",
+    "authors": "黄珏, 李正茂, 张珂, 江涛",
+    "doi": "10.11821/dlxb202107009",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国重要生态空间生态用地变化",
+    "authors": "高吉喜, 刘晓曼, 王超, 王勇, 付卓, 侯鹏, 吕娜",
+    "doi": "10.11821/dlxb202107010",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "蒙古高原草地利用特征",
+    "authors": "乌兰图雅",
+    "doi": "10.11821/dlxb202107011",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "青藏高原",
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "过去2000年中国农耕区拓展与垦殖率变化",
+    "authors": "方修琦, 何凡能, 吴致蕾, 郑景云",
+    "doi": "10.11821/dlxb202107012",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国建设用地的坡谱演化规律与爬坡影响",
+    "authors": "周亮, 党雪薇, 周成虎, 王波, 魏伟",
+    "doi": "10.11821/dlxb202107013",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "土地利用可持续性评价",
+    "authors": "韩博, 金晓斌, 孙瑞, 李寒冰, 梁鑫源, 周寅康",
+    "doi": "10.11821/dlxb202107014",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "农业旱灾综合风险防范多主体共识",
+    "authors": "吴瑶瑶, 江耀, 郭浩, 王静爱",
+    "doi": "10.11821/dlxb202107015",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "国际河流跨境水冲突的时空演化规律",
+    "authors": "王涛, 刘承良, 杜德斌",
+    "doi": "10.11821/dlxb202107016",
+    "year": 2021,
+    "volume": 76,
+    "issue": 7,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "地理学综合研究的维度",
+    "authors": "傅伯杰",
+    "doi": "10.11821/dlxb202201001",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "国土空间用途管制",
+    "authors": "樊杰, 周侃, 盛科荣",
+    "doi": "10.11821/dlxb202201002",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市化与生态环境耦合",
+    "authors": "方创琳, 周成虎, 顾朝林, 陈利顶, 李双成",
+    "doi": "10.11821/dlxb202201003",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球价值链与区域发展",
+    "authors": "贺灿飞, 陈韬",
+    "doi": "10.11821/dlxb202201004",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "中国粮食生产空间",
+    "authors": "刘彦随, 张紫雯, 王介勇",
+    "doi": "10.11821/dlxb202201005",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "青藏高原生态系统变化",
+    "authors": "张镱锂, 李兰晖, 丁明军, 郑度",
+    "doi": "10.11821/dlxb202201006",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "中国流动人口",
+    "authors": "朱宇, 林李月, 李亭亭, 柯文前",
+    "doi": "10.11821/dlxb202201007",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄河流域人地系统",
+    "authors": "刘小鹏, 马存霞, 魏丽, 程静, 魏静宜",
+    "doi": "10.11821/dlxb202201008",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市群空间结构",
+    "authors": "方创琳, 张国友, 薛德升",
+    "doi": "10.11821/dlxb202201009",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "气候变化与冰冻圈",
+    "authors": "秦大河, 姚檀栋, 丁永建, 任贾文",
+    "doi": "10.11821/dlxb202201010",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黑土地保护",
+    "authors": "张甘霖, 杨金玲, 赵玉国",
+    "doi": "10.11821/dlxb202201011",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城乡融合",
+    "authors": "龙花楼, 陈坤秋",
+    "doi": "10.11821/dlxb202201012",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国自然保护地",
+    "authors": "朱春全",
+    "doi": "10.11821/dlxb202201013",
+    "year": 2022,
+    "volume": 77,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地理学研究的科学问题",
+    "authors": "宋长青, 程昌秀, 高培超, 叶思菁, 沈石",
+    "doi": "10.11821/dlxb202202001",
+    "year": 2022,
+    "volume": 77,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "国家公园体制",
+    "authors": "陈利顶, 孙然好, 汪亚峰, 杨磊, 陈天宇, 郑华",
+    "doi": "10.11821/dlxb202202002",
+    "year": 2022,
+    "volume": 77,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "三江源国家公园",
+    "authors": "樊江文, 黄麟, 曹巍",
+    "doi": "10.11821/dlxb202202003",
+    "year": 2022,
+    "volume": 77,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "中国碳排放",
+    "authors": "方创琳, 王少剑, 刘海猛",
+    "doi": "10.11821/dlxb202202004",
+    "year": 2022,
+    "volume": 77,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地理信息系统",
+    "authors": "周成虎, 欧阳, 李增元",
+    "doi": "10.11821/dlxb202202005",
+    "year": 2022,
+    "volume": 77,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "数字孪生城市",
+    "authors": "甄峰, 张姗琪, 秦萧, 席广亮",
+    "doi": "10.11821/dlxb202202006",
+    "year": 2022,
+    "volume": 77,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "新基建",
+    "authors": "王姣娥, 杜德林, 金凤君",
+    "doi": "10.11821/dlxb202202007",
+    "year": 2022,
+    "volume": 77,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国区域经济韧性",
+    "authors": "孙久文, 朱晟君, 李伟",
+    "doi": "10.11821/dlxb202202008",
+    "year": 2022,
+    "volume": 77,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人文地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "农业碳排放",
+    "authors": "邓祥征, 赵文武, 王帅",
+    "doi": "10.11821/dlxb202202009",
+    "year": 2022,
+    "volume": 77,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "青藏高原气候变化",
+    "authors": "张人禾, 苏凤阁, 江志红, 高艳红, 郭维栋, 倪广恒, 游庆龙, 兰措, 周波涛",
+    "doi": "10.11821/dlxb202202010",
+    "year": 2022,
+    "volume": 77,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "粤港澳大湾区",
+    "authors": "林初昇, 张虹鸥, 黄耿志",
+    "doi": "10.11821/dlxb202202011",
+    "year": 2022,
+    "volume": 77,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "行为地理学",
+    "authors": "柴彦威, 塔娜",
+    "doi": "10.11821/dlxb202203001",
+    "year": 2022,
+    "volume": 77,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人文地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市活力",
+    "authors": "刘瑜, 陈舒婷, 姚欣, 龚俐",
+    "doi": "10.11821/dlxb202203002",
+    "year": 2022,
+    "volume": 77,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市韧性",
+    "authors": "修春亮, 李晓玲, 魏冶, 王绮",
+    "doi": "10.11821/dlxb202203003",
+    "year": 2022,
+    "volume": 77,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "人口收缩",
+    "authors": "刘盛和, 刘振, 戚伟",
+    "doi": "10.11821/dlxb202203004",
+    "year": 2022,
+    "volume": 77,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市群高质量发展",
+    "authors": "张国友, 方创琳",
+    "doi": "10.11821/dlxb202203005",
+    "year": 2022,
+    "volume": 77,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄河流域生态保护",
+    "authors": "傅伯杰, 王晓峰, 冯晓明, 王帅",
+    "doi": "10.11821/dlxb202203006",
+    "year": 2022,
+    "volume": 77,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国生态修复",
+    "authors": "彭建, 李冰, 董建权, 刘焱序, 吕丹娜, 吴健生, 王仰麟",
+    "doi": "10.11821/dlxb202203007",
+    "year": 2022,
+    "volume": 77,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "长江经济带",
+    "authors": "段学军, 虞孝感, 邹辉",
+    "doi": "10.11821/dlxb202203008",
+    "year": 2022,
+    "volume": 77,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "新型城镇化",
+    "authors": "方创琳, 鲍超, 马海涛",
+    "doi": "10.11821/dlxb202203009",
+    "year": 2022,
+    "volume": 77,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "海洋经济地理",
+    "authors": "韩增林, 李博, 张耀光",
+    "doi": "10.11821/dlxb202203010",
+    "year": 2022,
+    "volume": 77,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人文地理学",
+      "政治与地缘"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "乡村转型",
+    "authors": "龙花楼, 张英男, 刘彦随",
+    "doi": "10.11821/dlxb202203011",
+    "year": 2022,
+    "volume": 77,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄河流域高质量发展",
+    "authors": "金凤君, 马丽, 许堞",
+    "doi": "10.11821/dlxb202204001",
+    "year": 2022,
+    "volume": 77,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "碳排放效率",
+    "authors": "王少剑, 莫惠斌, 方创琳",
+    "doi": "10.11821/dlxb202204002",
+    "year": 2022,
+    "volume": 77,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城镇化与生态环境",
+    "authors": "刘海猛, 方创琳, 李咏红",
+    "doi": "10.11821/dlxb202204003",
+    "year": 2022,
+    "volume": 77,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "旅游流网络",
+    "authors": "吴必虎, 俞曦, 党宁",
+    "doi": "10.11821/dlxb202204004",
+    "year": 2022,
+    "volume": 77,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市群",
+    "authors": "姚士谋, 徐丽婷, 郑涛, 陈爽",
+    "doi": "10.11821/dlxb202204005",
+    "year": 2022,
+    "volume": 77,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "一带一路",
+    "authors": "刘卫东, 宋周莺, 刘慧, 叶尔肯·吾扎提, 宋涛",
+    "doi": "10.11821/dlxb202204006",
+    "year": 2022,
+    "volume": 77,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "城市收缩",
+    "authors": "吴康, 戚伟",
+    "doi": "10.11821/dlxb202204007",
+    "year": 2022,
+    "volume": 77,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "土地利用",
+    "authors": "刘纪远, 宁佳, 匡文慧, 徐新良, 张树文, 颜长珍, 李仁东, 吴世新, 胡云锋, 杜国明, 迟文峰, 潘涛, 宁静",
+    "doi": "10.11821/dlxb202204008",
+    "year": 2022,
+    "volume": 77,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国植被",
+    "authors": "朴世龙, 张新平, 陈安平, 刘强, 彭书时, 王旭辉, 周涛",
+    "doi": "10.11821/dlxb202204009",
+    "year": 2022,
+    "volume": 77,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "土壤侵蚀",
+    "authors": "刘宝元, 张科利, 刘刚, 谢云, 章文波, 殷水清",
+    "doi": "10.11821/dlxb202204010",
+    "year": 2022,
+    "volume": 77,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国旱地农业",
+    "authors": "邓祥征, 刘玉洁, 张红旗",
+    "doi": "10.11821/dlxb202204011",
+    "year": 2022,
+    "volume": 77,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "多灾种风险",
+    "authors": "史培军, 王静爱, 方伟华, 叶涛, 徐伟",
+    "doi": "10.11821/dlxb202204012",
+    "year": 2022,
+    "volume": 77,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地球系统科学",
+    "authors": "郭华东",
+    "doi": "10.11821/dlxb202205001",
+    "year": 2022,
+    "volume": 77,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "人文地理学方法论",
+    "authors": "顾朝林, 柴彦威, 蔡建明, 牛方曲, 孙斌栋, 甄峰, 张文忠",
+    "doi": "10.11821/dlxb202205002",
+    "year": 2022,
+    "volume": 77,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人文地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "国土空间优化",
+    "authors": "郝庆, 邓玲, 封志明",
+    "doi": "10.11821/dlxb202205003",
+    "year": 2022,
+    "volume": 77,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "粮食安全",
+    "authors": "成升魁, 闵庆文, 刘某承",
+    "doi": "10.11821/dlxb202205004",
+    "year": 2022,
+    "volume": 77,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市群碳达峰",
+    "authors": "方创琳, 梁龙武, 王振波",
+    "doi": "10.11821/dlxb202205005",
+    "year": 2022,
+    "volume": 77,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "气候变化与农业",
+    "authors": "潘根兴, 高民, 胡国华, 魏钦平, 杨晓光, 张文忠, 周广胜, 邹建文",
+    "doi": "10.11821/dlxb202205006",
+    "year": 2022,
+    "volume": 77,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "极端降水",
+    "authors": "张强, 姚玉璧, 王莺, 王素萍, 王劲松, 王有恒, 韩兰英",
+    "doi": "10.11821/dlxb202205007",
+    "year": 2022,
+    "volume": 77,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "农业文化遗产",
+    "authors": "闵庆文, 张碧天",
+    "doi": "10.11821/dlxb202205008",
+    "year": 2022,
+    "volume": 77,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理",
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "数据驱动的地理学",
+    "authors": "裴韬, 刘亚溪, 郭思慧, 舒华, 宋辞, 马廷, 杜云艳, 周成虎",
+    "doi": "10.11821/dlxb202205009",
+    "year": 2022,
+    "volume": 77,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "美丽中国",
+    "authors": "葛全胜, 方创琳, 杨林生",
+    "doi": "10.11821/dlxb202206001",
+    "year": 2022,
+    "volume": 77,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "生物多样性",
+    "authors": "马克平, 朱丽, 纪力强, 徐学红",
+    "doi": "10.11821/dlxb202206002",
+    "year": 2022,
+    "volume": 77,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "生态系统碳汇",
+    "authors": "于贵瑞, 朱剑兴, 徐丽, 何念鹏",
+    "doi": "10.11821/dlxb202206003",
+    "year": 2022,
+    "volume": 77,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "青藏高原地表过程",
+    "authors": "姚檀栋, 杨威, 余武生, 邬光剑, 赵华标, 杨晓新",
+    "doi": "10.11821/dlxb202206004",
+    "year": 2022,
+    "volume": 77,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "双碳目标",
+    "authors": "刘竹, 关大博, 刘茂辉, 刘文玲, 王思宇, 刘宇, 韩融, 刘耕源",
+    "doi": "10.11821/dlxb202206005",
+    "year": 2022,
+    "volume": 77,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国人口老龄化",
+    "authors": "杜鹏, 李龙",
+    "doi": "10.11821/dlxb202206006",
+    "year": 2022,
+    "volume": 77,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市更新",
+    "authors": "阳建强, 朱喜钢, 刘佳燕, 王承慧",
+    "doi": "10.11821/dlxb202206007",
+    "year": 2022,
+    "volume": 77,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市规模",
+    "authors": "焦利民, 许刚, 徐智邦, 董婷",
+    "doi": "10.11821/dlxb202206008",
+    "year": 2022,
+    "volume": 77,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "乡村振兴",
+    "authors": "刘彦随, 曹智",
+    "doi": "10.11821/dlxb202206009",
+    "year": 2022,
+    "volume": 77,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "夜光遥感",
+    "authors": "李德仁, 李熙",
+    "doi": "10.11821/dlxb202206010",
+    "year": 2022,
+    "volume": 77,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球变化",
+    "authors": "朴世龙, 岳超, 丁金枝, 郭兆迪",
+    "doi": "10.11821/dlxb202206011",
+    "year": 2022,
+    "volume": 77,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "山水林田湖草沙",
+    "authors": "傅伯杰, 刘焱序",
+    "doi": "10.11821/dlxb202301001",
+    "year": 2023,
+    "volume": 78,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地理学发展趋势",
+    "authors": "张国友, 宋长青",
+    "doi": "10.11821/dlxb202301002",
+    "year": 2023,
+    "volume": 78,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国式现代化",
+    "authors": "樊杰, 赵艳楠",
+    "doi": "10.11821/dlxb202301003",
+    "year": 2023,
+    "volume": 78,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "生态文明",
+    "authors": "葛全胜, 杨林生, 方创琳",
+    "doi": "10.11821/dlxb202301004",
+    "year": 2023,
+    "volume": 78,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "区域一体化",
+    "authors": "方创琳",
+    "doi": "10.11821/dlxb202301005",
+    "year": 2023,
+    "volume": 78,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "人与自然和谐共生",
+    "authors": "刘彦随",
+    "doi": "10.11821/dlxb202301006",
+    "year": 2023,
+    "volume": 78,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地球大数据",
+    "authors": "郭华东, 梁栋, 陈方, 刘洁",
+    "doi": "10.11821/dlxb202301007",
+    "year": 2023,
+    "volume": 78,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "地理信息科学"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "食物系统",
+    "authors": "成升魁, 汪寿阳, 刘某承, 王灵恩",
+    "doi": "10.11821/dlxb202301008",
+    "year": 2023,
+    "volume": 78,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "气候变化与健康",
+    "authors": "阚海东, 陈仁杰",
+    "doi": "10.11821/dlxb202301009",
+    "year": 2023,
+    "volume": 78,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "双碳战略",
+    "authors": "陈迎, 巢清尘",
+    "doi": "10.11821/dlxb202301010",
+    "year": 2023,
+    "volume": 78,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地球关键带",
+    "authors": "杨林生, 李发东, 张心昱",
+    "doi": "10.11821/dlxb202302001",
+    "year": 2023,
+    "volume": 78,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "数字化转型",
+    "authors": "王姣娥, 黄洁, 杜方叶",
+    "doi": "10.11821/dlxb202302002",
+    "year": 2023,
+    "volume": 78,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "长三角一体化",
+    "authors": "陈雯, 孙伟, 王珏",
+    "doi": "10.11821/dlxb202302003",
+    "year": 2023,
+    "volume": 78,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "水资源安全",
+    "authors": "夏军, 张翔, 张永勇",
+    "doi": "10.11821/dlxb202302004",
+    "year": 2023,
+    "volume": 78,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市群碳减排",
+    "authors": "方创琳, 王少剑, 王振波",
+    "doi": "10.11821/dlxb202302005",
+    "year": 2023,
+    "volume": 78,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "生态系统服务",
+    "authors": "李双成, 张才玉, 刘金龙, 朱文博, 马程, 王珏",
+    "doi": "10.11821/dlxb202302006",
+    "year": 2023,
+    "volume": 78,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市网络",
+    "authors": "甄峰, 王波, 秦萧, 陈映雪, 席广亮",
+    "doi": "10.11821/dlxb202302007",
+    "year": 2023,
+    "volume": 78,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "农业碳排放",
+    "authors": "赵荣钦, 黄贤金, 郧文聚, 吴克宁, 陈银蓉, 王少剑, 卢鹤立, 方恺",
+    "doi": "10.11821/dlxb202302008",
+    "year": 2023,
+    "volume": 78,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "大遗址保护",
+    "authors": "闵庆文, 何露, 孙业红",
+    "doi": "10.11821/dlxb202302009",
+    "year": 2023,
+    "volume": 78,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "海洋高质量发展",
+    "authors": "韩增林, 李博",
+    "doi": "10.11821/dlxb202302010",
+    "year": 2023,
+    "volume": 78,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "国土空间生态修复",
+    "authors": "吴健生, 彭建, 刘焱序",
+    "doi": "10.11821/dlxb202302011",
+    "year": 2023,
+    "volume": 78,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国生态地理区划更新和优化",
+    "authors": "王芳, 李炳元, 田思雨, 郑度, 葛全胜",
+    "doi": "10.11821/dlxb202401001",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "北方农村取暖方式家庭室内PM2.5污染差异",
+    "authors": "李尧捷, 门亚泰, 罗智瀚, 刘新蕾, 程和发, 陶澍, 沈国锋",
+    "doi": "10.11821/dlxb202401002",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "作物—牲畜—生物能源综合系统对中国农业源温室气体的影响评估",
+    "authors": "张帆, 蔡颖, 邓祥征, 姜群鸥, 吴锋",
+    "doi": "10.11821/dlxb202401003",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "精细光谱探测与计量分析技术在长江干流水质监测中的应用",
+    "authors": "赵宇博, 王雪霁, 刘骁, 巩凯杰, 邹磊, 林忠辉, 于涛, 鱼卫星, 胡炳樑",
+    "doi": "10.11821/dlxb202401004",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "地理信息科学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "基于流域系统模拟一情景优化的精细治理决策支持方法",
+    "authors": "秦承志, 朱良君, 申申, 吴彤, 肖桂荣, 吴升, 陈芸芝, 汪小钦, 冯险峰, 朱阿兴, 陆锋",
+    "doi": "10.11821/dlxb202401005",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国国际重要滨海湿地生态系统文化服务空间分异归因研究",
+    "authors": "钟敬秋, 高梦凡, 赵玉青, 彭帅, 王梦婷",
+    "doi": "10.11821/dlxb202401006",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "海洋与海岸带",
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "中国西南喀斯特石漠化治理对生物多样性的影响",
+    "authors": "龙明康, 白晓永, 李姿霖, 薛盈盈, 陈飞, 李朝君, 冉晨, 张思蕊, 杜朝超, 宋丰姣, 肖碧琴, 熊练",
+    "doi": "10.11821/dlxb202401007",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "生态环境"
+    ],
+    "regions": [
+      "西南地区"
+    ]
+  },
+  {
+    "title": "海岸带景观破碎化对固碳服务流的影响",
+    "authors": "闫晓露, 武帅, 吴雪雪, 王煜景然, 胡远满",
+    "doi": "10.11821/dlxb202401008",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "生态系统服务视角下的社会—生态系统耦合模拟研究进展",
+    "authors": "高阳, 沈振, 张中浩, 熊巨华",
+    "doi": "10.11821/dlxb202401009",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "能源地理研究的发展与展望",
+    "authors": "杨宇, 郭越, 樊杰, 刘毅",
+    "doi": "10.11821/dlxb202401010",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "语言学视角下的地图演化",
+    "authors": "于峰一泽, 汤国安, 陆鼎阳, 林晓芬, 胡光辉, 沈婕, 吴明光",
+    "doi": "10.11821/dlxb202401011",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "社会地理计算的理论逻辑与研究范式及展望",
+    "authors": "苏世亮, 王卓伦, 何深静, 徐阳, 陈逸敏, 兰天",
+    "doi": "10.11821/dlxb202401012",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人文地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "北京森林表土碳组分城郊梯度变化",
+    "authors": "田越韩, 郭泓伯, 高晓飞, 夏楠, 杜恩在",
+    "doi": "10.11821/dlxb202401013",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华北地区"
+    ]
+  },
+  {
+    "title": "气候变化下中国植被GPP与土壤水的互馈关系",
+    "authors": "罗敏, 孟凡浩, 王云倩, 萨楚拉, 包玉海, 刘铁",
+    "doi": "10.11821/dlxb202401014",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "气候与全球变化",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国东部季风区山地落叶阔叶林上线分布特征及其地理解释",
+    "authors": "王志勇, 韩芳, 李传荣, 李坤, 穆豪祥, 王哲",
+    "doi": "10.11821/dlxb202401015",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "鄱阳湖草洲景观连通性对植物多样性的影响",
+    "authors": "张成, 陈文波, 黄芳芳",
+    "doi": "10.11821/dlxb202401016",
+    "year": 2024,
+    "volume": 79,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "广东省村镇聚落体系演化及其优化重组",
+    "authors": "杨忍, 邓颖贤",
+    "doi": "10.11821/dlxb202402001",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "农牧交错带村镇生活垃圾逆向物流模式",
+    "authors": "张健, 周侃",
+    "doi": "10.11821/dlxb202402002",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "交通与基础设施"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "农户视角下乡村感知韧性的作用机制",
+    "authors": "王亚男, 吕晓, 张学波",
+    "doi": "10.11821/dlxb202402003",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "日本国土开发与城乡融合推动乡村振兴",
+    "authors": "李东坡, 米洁, 周慧",
+    "doi": "10.11821/dlxb202402004",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "城乡生活服务等值化多级定量测度",
+    "authors": "周永伟, 刘睿, 马踏泉, 赵子慧, 胡进超",
+    "doi": "10.11821/dlxb202402005",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "金融供给对中国乡村高质量发展的影响",
+    "authors": "王毅, 苗转莹, 陆玉麒, 朱英明",
+    "doi": "10.11821/dlxb202402006",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "长三角地区人口空间均衡模型建构及应用",
+    "authors": "程晨, 丁金宏, 顾高翔, 田阳",
+    "doi": "10.11821/dlxb202402007",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "城市政府驻地迁移的经济绩效评估",
+    "authors": "孙斌栋, 潘昱琪, 张婷麟, 周慧敏",
+    "doi": "10.11821/dlxb202402008",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "南京内城日夜间社会空间分异",
+    "authors": "宋伟轩, 徐旳, 王捷凯, 曹辉, 黄琴诗",
+    "doi": "10.11821/dlxb202402009",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "长江经济带城市扩张的时空分异特征及影响机制",
+    "authors": "张敏, 杨励雅, 胡卓玮, 杨子情",
+    "doi": "10.11821/dlxb202402010",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "东海海岸带县域城市韧性演化及影响因素",
+    "authors": "应超, 李加林, 刘永超, 张海涛, 田鹏, 龚虹波",
+    "doi": "10.11821/dlxb202402011",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "中国在海上丝绸之路布局港口的供给水平",
+    "authors": "苏晗, 王列辉",
+    "doi": "10.11821/dlxb202402012",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "交通与基础设施",
+      "政治与地缘"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "西藏自治区层级医疗设施可达性精细化评价",
+    "authors": "刘泽, 程杨, 陶卓霖, 孔劲松",
+    "doi": "10.11821/dlxb202402013",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "交通与基础设施",
+      "人口与健康地理"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "中国乡村旅游地不平衡不充分发展",
+    "authors": "周晓芳, 邓俊",
+    "doi": "10.11821/dlxb202402014",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "游客与旅游地明星动物商品化的邂逅研究",
+    "authors": "尹铎, 卢薇, 朱竑",
+    "doi": "10.11821/dlxb202402015",
+    "year": 2024,
+    "volume": 79,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市网络体系",
+    "authors": "王姣娥, 张佩, 焦敬娟",
+    "doi": "10.11821/dlxb202501001",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "乡村地域系统",
+    "authors": "刘彦随, 龙花楼, 李裕瑞",
+    "doi": "10.11821/dlxb202501002",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球气候变化与碳中和",
+    "authors": "朴世龙, 刘竹, 王少剑",
+    "doi": "10.11821/dlxb202501003",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "生态环境"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "青藏高原生态系统",
+    "authors": "张镱锂, 刘林山, 王兆锋",
+    "doi": "10.11821/dlxb202501004",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "城市群碳达峰碳中和",
+    "authors": "方创琳, 刘海猛, 王振波, 李广东",
+    "doi": "10.11821/dlxb202501005",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "流动人口",
+    "authors": "朱宇, 林李月",
+    "doi": "10.11821/dlxb202501006",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄河流域生态保护",
+    "authors": "刘昌明, 刘小莽, 汤秋鸿",
+    "doi": "10.11821/dlxb202501007",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "土地系统科学",
+    "authors": "刘纪远, 邵全琴, 匡文慧",
+    "doi": "10.11821/dlxb202501008",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "生态产品价值",
+    "authors": "欧阳志云, 郑华, 肖燚",
+    "doi": "10.11821/dlxb202501009",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "人工智能地理学",
+    "authors": "刘瑜, 郭浩, 李海峰",
+    "doi": "10.11821/dlxb202501010",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "网络与地缘政治",
+    "authors": "刘卫东, 宋涛",
+    "doi": "10.11821/dlxb202501011",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城市更新与绅士化",
+    "authors": "宋伟轩, 何深静, 陈培阳, 黄幸, 孙洁, 赵美婷",
+    "doi": "10.11821/dlxb202501012",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "人文地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "国土空间治理",
+    "authors": "陈明星, 叶超, 周侃",
+    "doi": "10.11821/dlxb202501013",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "环境健康地理",
+    "authors": "杨林生, 王五一, 李永华",
+    "doi": "10.11821/dlxb202501014",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "旅游时空行为",
+    "authors": "黄潇婷, 李玟璇, 张海平",
+    "doi": "10.11821/dlxb202501015",
+    "year": 2025,
+    "volume": 80,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国生态地理干湿区对气候变化响应的非线性特征",
+    "authors": "殷弥佳, 尹云鹤, 邓浩宇, 吴绍洪, 郑度",
+    "doi": "10.11821/dlxb202601001",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "蒙古高原多类型干旱级联传播的阈值演变及驱动解析",
+    "authors": "陈红光, 孟凡浩, 萨楚拉, 罗敏, 刘铁, 迟文峰, 匡文慧, 包玉海, SONOMDAGVA Chonokhuu, ENDON Garmayev",
+    "doi": "10.11821/dlxb202601002",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "青藏高原",
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "基于图神经网络的长三角臭氧浓度时空格局模拟",
+    "authors": "林子琪, 王硕, 许菁, 史培军, 马瑶瑶, 王怡雯, 张钢锋",
+    "doi": "10.11821/dlxb202601003",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "地理信息科学"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "科尔沁沙地土壤沙化进程与风蚀驱动因子关系",
+    "authors": "常嘉乐, 石昊, 李方昊, 刘正宏, 范昊明",
+    "doi": "10.11821/dlxb202601004",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黑水河流域产沙特征及模拟研究",
+    "authors": "朱玲玲, 杨成刚, 陈根, 曾凌, 格宇轩",
+    "doi": "10.11821/dlxb202601005",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国农业全要素生产率对温室气体排放强度的影响效应",
+    "authors": "许悦, 徐湘博, 赵启然, 张林秀",
+    "doi": "10.11821/dlxb202601006",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "广州市不同产业用地空间与碳排放的关联特征及驱动因素",
+    "authors": "王少剑, 彭麒祯",
+    "doi": "10.11821/dlxb202601007",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "多尺度视角下甘肃省社会水循环碳排放测算与预测",
+    "authors": "钱龙霞, 罗耀帅, 王红瑞, 刘昌明, 赵勇",
+    "doi": "10.11821/dlxb202601008",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "西北干旱区"
+    ]
+  },
+  {
+    "title": "长三角城市群碳不公平格局及其碳配额",
+    "authors": "李咏华, 江和洲, 姚松",
+    "doi": "10.11821/dlxb202601009",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "华东地区"
+    ]
+  },
+  {
+    "title": "人类活动影响下多尺度生物多样性足迹研究进展",
+    "authors": "王磊, 王海月, 方婷婷, 宋春桥, 林耀奔, 段学军",
+    "doi": "10.11821/dlxb202601010",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国自然保护地政策的演化格局与变迁逻辑",
+    "authors": "王金伟, 刘敏, 蒋红云, 孙洁, 王启翔",
+    "doi": "10.11821/dlxb202601011",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "长江经济带城市生态韧性与生态效率的协调发展",
+    "authors": "张明斗, 邓岚峰, 王传超",
+    "doi": "10.11821/dlxb202601012",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "海洋政治地理研究进展与展望",
+    "authors": "刘云刚, 李淑琴, 王丰龙, 黄燕, 王韬, 彭飞, 刘玄宇, 杨文才",
+    "doi": "10.11821/dlxb202601013",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "中国云桂边境地域功能演化与优化路径",
+    "authors": "王鹏程, 陆汝成, 林树高, 马国斌, 黎亦云",
+    "doi": "10.11821/dlxb202601014",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "多元地缘体双层博弈下阿富汗地缘环境变化解析",
+    "authors": "牛福长, 陈秀红, 胡志丁",
+    "doi": "10.11821/dlxb202601015",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "政治与地缘"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "行星边界和安全公正运行空间的阈值与级联及尺度推绎",
+    "authors": "卞鸿雁, 邬建国, 张军泽, 朱梓涵, 高洁, 龚梦钰, 刘焱序",
+    "doi": "10.11821/dlxb202601016",
+    "year": 2026,
+    "volume": 81,
+    "issue": 1,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "新时代乡村建设的地理学研究",
+    "authors": "李裕瑞",
+    "doi": "10.11821/dlxb202602001",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城乡融合发展与乡村现代化转型",
+    "authors": "谭林, 龙花楼",
+    "doi": "10.11821/dlxb202602002",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地域—技术—权力视角下铁路地缘政治研究框架",
+    "authors": "孙曼, 宋涛, 刘卫东",
+    "doi": "10.11821/dlxb202602003",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城市新质生产力的时空差距与内源贡献",
+    "authors": "张朝辉, 王业强, 罗杨帆",
+    "doi": "10.11821/dlxb202602004",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "长江经济带新质生产力对旅游全要素生产率的影响机理",
+    "authors": "王兆峰, 彭雯",
+    "doi": "10.11821/dlxb202602005",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "本土领先企业全球生产网络重构特征及机制——以华为为例",
+    "authors": "陈肖飞, 张雯璐, 胡永桂, 苗长虹",
+    "doi": "10.11821/dlxb202602006",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人文地理学"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "中国新能源汽车产业创新网络结构洞格局及空间模式",
+    "authors": "姜海宁, 王会宜, 马海涛, 段健",
+    "doi": "10.11821/dlxb202602007",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "广东省新能源汽车跨城出行的空间格局与影响因素",
+    "authors": "李苑君, 陈嘉璇, 陈卓, 吴旗韬, 芮洋, 沈堪海",
+    "doi": "10.11821/dlxb202602008",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "社会基础设施对深圳市边缘群体形成与治理转型的影响",
+    "authors": "朱竑, 孟思绮, 董皓平, 谢晓如",
+    "doi": "10.11821/dlxb202602009",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "交通与基础设施"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "贸易网络嵌入驱动国家出口产业升级的迂回路径",
+    "authors": "王文宇, 贺灿飞, 李志斌",
+    "doi": "10.11821/dlxb202602010",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "成都和重庆创新空间的中心—外围结构比较研究",
+    "authors": "王立, 刘智超",
+    "doi": "10.11821/dlxb202602011",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "西南地区"
+    ]
+  },
+  {
+    "title": "地域文化差异对流动人口居留意愿的影响",
+    "authors": "盛亦男, 尚佳佳, 张现苓, 杨旭宇",
+    "doi": "10.11821/dlxb202602012",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国航运网络韧性的动态过程及其影响因素",
+    "authors": "秦娅风, 郭建科, 王绍博, 孙卓",
+    "doi": "10.11821/dlxb202602013",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "不同类型案例区慢旅游产业生态系统理论模式建构",
+    "authors": "何蔓莉, 卢长宝",
+    "doi": "10.11821/dlxb202602014",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "关系空间视角下旅游地全球地方化的演进逻辑——以厦门鼓浪屿为例",
+    "authors": "花玉莲, 许艳, 陆林, 孔祥梅",
+    "doi": "10.11821/dlxb202602015",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理"
+    ],
+    "regions": [
+      "海洋与海岸带",
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "传统村落旅游活化与民生福祉提升协同融通路径及机制",
+    "authors": "麻学锋, 廖月映",
+    "doi": "10.11821/dlxb202602016",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理",
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "网络流量和旅游活动对居民生活圈行为的非线性影响——以北京老城为例",
+    "authors": "崔喆, 张晓东, 吴兰若, 何莲娜",
+    "doi": "10.11821/dlxb202602017",
+    "year": 2026,
+    "volume": 81,
+    "issue": 2,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理"
+    ],
+    "regions": [
+      "华北地区"
+    ]
+  },
+  {
+    "title": "现代地理科学与工程探析",
+    "authors": "刘彦随, 冯巍仑, 苏思信, 黄鑫鑫",
+    "doi": "10.11821/dlxb202603001",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "资源环境承载力的阈值关联理论与应用场景",
+    "authors": "鲍超, 徐牧天",
+    "doi": "10.11821/dlxb202603002",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "地图概念的西西弗斯困境与破解路径",
+    "authors": "苏世亮, 李千千, 杜清运, 李霖, 王令琦, 张江玥, 亢孟军, 翁敏",
+    "doi": "10.11821/dlxb202603003",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国耕地\"非粮化\"研究进展及多尺度治理框架",
+    "authors": "尹君锋, 宋长青, 叶思菁, 高培超",
+    "doi": "10.11821/dlxb202603004",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国农村居民点用地和耕地利用转型耦合",
+    "authors": "曲衍波, 展凌云, 张青青, 贺薪翰, 李燕",
+    "doi": "10.11821/dlxb202603005",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "历史地理研究中的微观区域及其意义",
+    "authors": "潘晟, 赵悦如",
+    "doi": "10.11821/dlxb202603006",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "秦巴山区人类活动强度变化分析",
+    "authors": "姚永慧, 谢文琪",
+    "doi": "10.11821/dlxb202603007",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "尼泊尔人居环境地形适宜性评价",
+    "authors": "袁祯宇, 李鹏, 封志明, 杨艳昭, 姜鲁光",
+    "doi": "10.11821/dlxb202603008",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "苏皖沿江平原全新世水文气候变化与先秦时期聚落遗址演变响应",
+    "authors": "罗文菁, 吴立, 马春梅, 路曙光, 许子怡, 管后春, 于圣佳, 方芯悦, 周迎秋",
+    "doi": "10.11821/dlxb202603009",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄土高原考古遗址蜗牛同位素重建古人生存环境",
+    "authors": "张丹, 陈国科, 韩建业, 张情, 宗秀兰, 董吉宝, 杨晓燕",
+    "doi": "10.11821/dlxb202603010",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "生态环境"
+    ],
+    "regions": [
+      "青藏高原",
+      "西北干旱区"
+    ]
+  },
+  {
+    "title": "中国数字经济对城市土地利用绩效的影响机制",
+    "authors": "张杰, 李效顺, 耿艺伟, 陈姜全, 张轲",
+    "doi": "10.11821/dlxb202603011",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "明清时期两湖地区耕地面积重建与时空变化分析",
+    "authors": "李屹凯, 石羽腾, 叶瑜, 方修琦",
+    "doi": "10.11821/dlxb202603012",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "英罗湾湿地沉积记录的近700年红树林演变历史",
+    "authors": "万秋池, 刘晓艳, 鲍锟山, 张雅泽, 叶浩欣, 钟静, 林湛沂, 乐远福, 黄康有, 郑卓",
+    "doi": "10.11821/dlxb202603013",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "生态系统致害的理论建构与实证研究",
+    "authors": "杨遨郗, 王亚辉, 杨庆媛, 柯新利, 辛良杰, 李秀彬, 孔祥斌",
+    "doi": "10.11821/dlxb202603014",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "社交媒体数据在生态系统文化服务中的应用",
+    "authors": "张日玄, 彭建, 徐子涵, 涂俊全, 王佳斌",
+    "doi": "10.11821/dlxb202603015",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "渭河流域生态安全格局构建",
+    "authors": "陈谢扬, 杨雨萌, 朱炳臣, 李同昇, 朱小青, 徐博",
+    "doi": "10.11821/dlxb202603016",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "高寒河源区雨力侵蚀风险的抑减效应",
+    "authors": "谢旭红, 杨林山",
+    "doi": "10.11821/dlxb202603017",
+    "year": 2026,
+    "volume": 81,
+    "issue": 3,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城乡等值融合理论及应用",
+    "authors": "方创琳, 王姣娥, 陈明星, 杨宇, 李广东, 孙思奥, 黄洁",
+    "doi": "10.11821/dlxb202604001",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "跨区域城乡融合发展的驱动机制与实践路径",
+    "authors": "段进, 薛松, 姜莹",
+    "doi": "10.11821/dlxb202604002",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国城乡交通融合的理论内涵与空间格局",
+    "authors": "王姣娥, 何宛芩, 黄洁, 陈卓",
+    "doi": "10.11821/dlxb202604003",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "交通与基础设施"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "城乡融合进程下城乡梯度热环境演化及乡村景观调控作用",
+    "authors": "李广东, 李璐函, 关洛桐",
+    "doi": "10.11821/dlxb202604004",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "农业与乡村地理",
+      "生态环境"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "基于用水缺口的中国城乡用水竞争格局演变",
+    "authors": "孙思奥, 刘延东, 付梓岩, 刘梦航, 方创琳",
+    "doi": "10.11821/dlxb202604005",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "全球城乡聚落演变的差异化时空特征及响应机制",
+    "authors": "刘志涛, 方创琳, 关洛桐, 刘梦航, 陈泽慧",
+    "doi": "10.11821/dlxb202604006",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "都市圈城乡公共服务融合水平测度方法与应用",
+    "authors": "崔磊波, 王姣娥, 陈卓, 常翔僖",
+    "doi": "10.11821/dlxb202604007",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "交通与基础设施"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国非遗在东南亚的转文化传播过程与机制",
+    "authors": "孙九霞, 罗意林",
+    "doi": "10.11821/dlxb202604008",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "陕西袁家村文旅实践的发展语境与全球南方价值",
+    "authors": "白凯, 王博林, 史跞升, 冯岳",
+    "doi": "10.11821/dlxb202604009",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "深圳湾湿地边界化和去边界化过程及机制",
+    "authors": "封丹, 蔡晓梅",
+    "doi": "10.11821/dlxb202604010",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "一带一路倡议下来华留学生的流动愿景与地方协商",
+    "authors": "高权, 张茜, 周妍",
+    "doi": "10.11821/dlxb202604011",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "一带一路倡议下中老边境的普洱茶经济发展与文化边界建构",
+    "authors": "尹铎, 何洁, 王学基, 林煦丹",
+    "doi": "10.11821/dlxb202604012",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "中国均衡发展水平测度及模式识别",
+    "authors": "李博, 王一雯",
+    "doi": "10.11821/dlxb202604013",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国直播电商经济的时空演变特征与区域发展模式",
+    "authors": "张英浩, 盛科荣, 孙威, 张文忠",
+    "doi": "10.11821/dlxb202604014",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "资金流嵌入区域海洋经济流空间的网络特征及外部性",
+    "authors": "郭建科, 罗皓, 解彤, 韩韦冰, 邓芷晴",
+    "doi": "10.11821/dlxb202604015",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "海洋与海岸带"
+    ]
+  },
+  {
+    "title": "中国光伏制造业价值链空间组织演化与升级路径",
+    "authors": "练文华, 张晓平, 吴爱萍, 宋佳雯, 潘仲璟",
+    "doi": "10.11821/dlxb202604016",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "论新时代地理学的育人价值",
+    "authors": "李思瑶, 汤国安, 朱雪梅, 熊礼阳",
+    "doi": "10.11821/dlxb202604017",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国地理学研究生培养机构的发展1978—2024",
+    "authors": "孙俊, 和峰燕, 潘玉君, 李秋赢, 杨玉玲, 朱思吉",
+    "doi": "10.11821/dlxb202604018",
+    "year": 2026,
+    "volume": 81,
+    "issue": 4,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "美丽中国建设的地理学研究",
+    "authors": "葛全胜, 邓浩宇, 朱会义, 赵东升, 杨林生",
+    "doi": "10.11821/dlxb202605001",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "人工智能时代的人文地理学科范式变化及挑战与发展路径",
+    "authors": "潘峰华, 王宗相, 程杨, 李强",
+    "doi": "10.11821/dlxb202605002",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人文地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "社会—生态网络：生态系统服务关联分析新视角",
+    "authors": "林逸凡, 彭建, 林一帆, 余姝颖",
+    "doi": "10.11821/dlxb202605003",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "跨境流域可持续发展研究进展",
+    "authors": "周仪琪, 黄贤金",
+    "doi": "10.11821/dlxb202605004",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "生态环境",
+      "政治与地缘"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "冲积性弯曲河流平面迁移规律研究综述",
+    "authors": "胡纪喆, 夏军强, 邓珊珊",
+    "doi": "10.11821/dlxb202605005",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "蒙古高原范围界定与地貌区划研究",
+    "authors": "王志勇, 王楠, 刘洋, 程维明, 陈红兵, 张洪岩, 赵建军",
+    "doi": "10.11821/dlxb202605006",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学"
+    ],
+    "regions": [
+      "青藏高原",
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "基于深度学习的华南地区滑坡时空预警模型",
+    "authors": "袁少雄, 宫清华, 魏平新, 李湘姣, 王钧, 周志华, 刘菁, 刘博文, 陈宇",
+    "doi": "10.11821/dlxb202605007",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "地理信息科学"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "南浔平原河网结构—连通—网络时空特征及其影响因素",
+    "authors": "陆苗, 李梅, 陈伟杰, 戚永年, 张浩博, 何康烨",
+    "doi": "10.11821/dlxb202605008",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄河水源涵养区源头小流域径流变化的驱动机制",
+    "authors": "朱薇儒, 梁康, 刘昌明",
+    "doi": "10.11821/dlxb202605009",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国再生水资源的分布特征及其影响因素",
+    "authors": "张应华",
+    "doi": "10.11821/dlxb202605010",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "黄土高原东部典型植物用水策略对不同干旱强度的响应",
+    "authors": "杜家豪, 孙从建, 陈伟, 刘海蓉, 王婷",
+    "doi": "10.11821/dlxb202605011",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "自然地理学",
+      "气候与全球变化"
+    ],
+    "regions": [
+      "青藏高原",
+      "西北干旱区"
+    ]
+  },
+  {
+    "title": "中国耕地保护效率演进及其粮食安全效应",
+    "authors": "王兆峰, 张先甜, 吴卫",
+    "doi": "10.11821/dlxb202605012",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "广东省耕地多功能空间关联网络时空演变特征",
+    "authors": "周俊轩, 朱庆莹",
+    "doi": "10.11821/dlxb202605013",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "华南地区"
+    ]
+  },
+  {
+    "title": "黑河流域绿洲城市扩张对生境质量的影响",
+    "authors": "王录仓, 付淼",
+    "doi": "10.11821/dlxb202605014",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "西北干旱区"
+    ]
+  },
+  {
+    "title": "农业地域功能转型与耕地生态化利用耦合机制",
+    "authors": "杨林朋, 刘彦随, 苏思信, 王介勇, 刘亚群",
+    "doi": "10.11821/dlxb202605015",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "长江流域植被对复合干旱热浪事件的响应评估",
+    "authors": "王正, 徐月, 张璇, 郝芳华, 付永硕",
+    "doi": "10.11821/dlxb202605016",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "气候与全球变化",
+      "自然地理学"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国地理标志农产品时空分异格局及其增收机制",
+    "authors": "江娟丽, 王智慧, 王亚辉, 杨庆媛, 楚亚军, 王术坤",
+    "doi": "10.11821/dlxb202605017",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "可持续膳食视角下中国人口—耕地—粮食的供需匹配",
+    "authors": "朱媛媛, 路鑫, 朱晓华",
+    "doi": "10.11821/dlxb202605018",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理",
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "环境—健康视角下中国城乡膳食结构与数量优化",
+    "authors": "吴华清, 张朝, 梅晴航, 李少坤, 李思畅, 徐佳路, 陶福禄",
+    "doi": "10.11821/dlxb202605019",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "生态环境"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "青藏高原农牧交错区居民家庭膳食结构与营养特征——以林芝为例",
+    "authors": "王灵恩, 卢艺茹, 李云云, 张宪洲, 成升魁",
+    "doi": "10.11821/dlxb202605020",
+    "year": 2026,
+    "volume": 81,
+    "issue": 5,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "青藏高原"
+    ]
+  },
+  {
+    "title": "地理学视角下中国人口收缩的研究进展与展望",
+    "authors": "刘振, 刘盛和",
+    "doi": "10.11821/dlxb202606001",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "人口与健康地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "体积视角下边境地理认知及其地理学研究展望",
+    "authors": "郭垠宏, 宋涛",
+    "doi": "10.11821/dlxb202606002",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "政治与地缘"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国省域胡焕庸线划定与验证及其地理意义",
+    "authors": "刘小鹏, 常家玲, 马筱筱",
+    "doi": "10.11821/dlxb202606003",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "乡村聚—耕—业三维共生理论模型及实证分析",
+    "authors": "张文博, 李红波, 胡晓亮, 张小林, 魏柏浩",
+    "doi": "10.11821/dlxb202606004",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "多学科视角的乡村旅游发展认知及地理学研究议题深化",
+    "authors": "何琼峰, 宁志中, 彭爽",
+    "doi": "10.11821/dlxb202606005",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "长江经济带新型城镇化时空格局与驱动机制",
+    "authors": "陈泽慧, 方创琳",
+    "doi": "10.11821/dlxb202606006",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "北京市城市行政区域界线与居民认知边界的差异",
+    "authors": "赵景慧, 万姝其, 张洪谋",
+    "doi": "10.11821/dlxb202606007",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "华北地区"
+    ]
+  },
+  {
+    "title": "北京老城城市更新绅士化效应与空间分异特征",
+    "authors": "肖超伟, 谢子涵, 张丁丹, 于凯, 张旻薇, 刘合林",
+    "doi": "10.11821/dlxb202606008",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "人文地理学"
+    ],
+    "regions": [
+      "华北地区"
+    ]
+  },
+  {
+    "title": "京津冀城市群高新技术企业异地研发部门布局特征及影响因素",
+    "authors": "赖琳琳, 任建辉, 覃成林",
+    "doi": "10.11821/dlxb202606009",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "华北地区"
+    ]
+  },
+  {
+    "title": "中国区域科技创新竞争力的多维协调演化及其形成机制",
+    "authors": "李冬, 杨万平",
+    "doi": "10.11821/dlxb202606010",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "开发区产业演化的典型事实与影响机制",
+    "authors": "金阳, 付翔翔, 程子浩, 孔翔",
+    "doi": "10.11821/dlxb202606011",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "欠发达地区高质量发展路径研究——以武陵山区为例",
+    "authors": "冷婧, 彭继增, 丁建军",
+    "doi": "10.11821/dlxb202606012",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "中国国家综合运输通道发展评价与空间格局分析",
+    "authors": "赵鹏军, 袁丹丹, 侯勇企, 郑昱, 林心雪",
+    "doi": "10.11821/dlxb202606013",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "跨学科研究"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "交通基础设施对中美国土空间优势的塑造与模式研究",
+    "authors": "张之幸, 金凤君, 陈卓, 李永玲",
+    "doi": "10.11821/dlxb202606014",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "交通与基础设施",
+      "城市与区域发展"
+    ],
+    "regions": [
+      "国际/全球"
+    ]
+  },
+  {
+    "title": "中国国家级城市群建设对旅游经济增长的影响机制",
+    "authors": "王金伟, 衷骏, 高颖, 陈泓文, 许庆勇",
+    "doi": "10.11821/dlxb202606015",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "湖南省数字赋能乡村旅游高质量发展的区域异质性及发展路径",
+    "authors": "黄卉洁, 黄静波, 蒋二萍, 赵勇为",
+    "doi": "10.11821/dlxb202606016",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "武汉都市圈铁路网络可达性对生活设施功能层级的影响",
+    "authors": "朱琪钰, 郑文升, 王晓芳, 熊亚骏",
+    "doi": "10.11821/dlxb202606017",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "城市与区域发展",
+      "交通与基础设施"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "乡村旅游帮扶中的战略耦合与可持续产业升级",
+    "authors": "刘英迢, 刘逸, 韩磊, 金珺",
+    "doi": "10.11821/dlxb202606018",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "基于多层次视角的传统村落旅游地演化过程与机制——以西递、宏村为例",
+    "authors": "孔祥梅, 花玉莲, 陆林, 杨仲元, 黄婷",
+    "doi": "10.11821/dlxb202606019",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理",
+      "农业与乡村地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  },
+  {
+    "title": "关中民俗文化旅游化的陷阱识别与生成逻辑",
+    "authors": "陈杰, 胡宪洋, 黄松山",
+    "doi": "10.11821/dlxb202606020",
+    "year": 2026,
+    "volume": 81,
+    "issue": 6,
+    "pages": "",
+    "keywords": [],
+    "abstract": "",
+    "categories": [
+      "旅游地理"
+    ],
+    "regions": [
+      "全国/跨区域"
+    ]
+  }
+]
